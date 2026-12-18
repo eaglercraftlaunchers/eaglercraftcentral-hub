@@ -33,7 +33,8 @@
    ps: I kinda forgot to give you the urls for Eaglercraft Central, so here they are - 
     
     - https://bobthebuilderb.github.io/eaglercraftcentral
-    - https://eaglercraftcentral.vercel.app
+    - https://eaglercraftcentral.pages.dev (main address, on Cloudflare Pages)
+    - https://eaglercraftcentral.vercel.app (paused by Vercel until Jan 17 2027)
     - https://eaglercraftcentral.netlify.app/
     - https://sites.google.com/view/eaglercraftcentral
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
